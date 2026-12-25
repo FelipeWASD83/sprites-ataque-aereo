@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 FelipeWASD83
+Copyright (c) 2026 Felipe
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,10 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-----------------------------------------------------------------------------
-Material by others keeps its own licence. The list, with links, is in
-data/credits.json and inside the game, under Credits:
-  Natural Earth (public domain), HYDE 3.3, World Bank, Maddison Project and
-  Wittgenstein Centre (CC BY 4.0), flag-icons (MIT, data/flags),
-  Archivo (SIL OFL 1.1, assets/fonts), Musopen recordings (CC0, assets/audio).
